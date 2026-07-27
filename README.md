@@ -7,7 +7,7 @@ per call.
 ## Install
 
 ```bash
-npx skills add samsadsam/kelam-skills --all --yes
+npx skills add nousdata/kelam-skills --all --yes
 ```
 
 These skills call `call.kelam.sh` through the [agentcash](https://agentcash.dev) x402 wallet, so
